@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fefdf4;
+  font-family: 'Arial', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 400px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  padding: 20px;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.btn {
+  background-color: #ffee88;
+  color: #f87e8a;
+  padding: 15px 40px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  transition: 0.2s ease;
+  width: 100%;
+  max-width: 300px;
+  text-align: center;
+}
+
+.btn:hover {
+  background-color: #fddc65;
+}
+
+footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #ffee88;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 12px;
+  color: #f87e8a;
+}
+
+footer span {
+  font-size: 14px;
+}
+
+/* Responsif untuk layar besar (desktop) */
+@media (min-width: 768px) {
+  .container {
+    max-width: 500px;
+    padding: 40px;
+  }
+
+  .btn {
+    font-size: 20px;
+    padding: 15px 50px;
+  }
+
+  footer {
+    font-size: 14px;
+  }
+
+  footer span {
+    font-size: 16px;
+  }
+}

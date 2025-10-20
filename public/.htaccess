@@ -1,0 +1,7 @@
+# .htaccess for public folder
+Options -Indexes
+DirectoryIndex index.php
+
+# Block direct access to src folder
+RewriteEngine On
+RewriteRule ^src/ - [F,L]
